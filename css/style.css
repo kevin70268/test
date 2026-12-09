@@ -8,7 +8,7 @@
 body {
     font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
     background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
-    color: #2c3e50;
+    color: grey;
     line-height: 1.7;
     min-height: 100vh;
 }
