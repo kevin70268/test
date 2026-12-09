@@ -78,14 +78,14 @@ header h1 {
 /* 頭像 */
 .avatar-box {
     position: relative;
-    width: 140px;
-    height: 140px;
+    width: 350px;
+    height: 350px;
     margin: 0 auto;
 }
 
 .avatar {
-    width: 140px;
-    height: 140px;
+    width: 350px;
+    height: 350px;
     border-radius: 50%;
     object-fit: cover;
     border: 4px solid #667eea;
